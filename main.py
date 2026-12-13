@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "BTC $50,850 on Friday, December 18: positioning is one-sided short "
-    "after the midweek flush, so spot dip-buying into thin pre-Christmas "
-    "liquidity forces a short squeeze into quad witching."
+    "BTC $50,850 on Friday, December 18: crowded shorts after the "
+    "midweek flush leave no sellers left, so any spot dip-buying into "
+    "thin pre-Christmas liquidity triggers a forced squeeze into quad witching."
 )
 
 
